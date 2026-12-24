@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+        android:id="@+id/player"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:descendantFocusability="blocksDescendants"
+        app:enableAutomaticInitialization="false" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="8dp"
+        android:textColor="#FFFFFF" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+
+        <Button android:id="@+id/back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-10 dtk" />
+        <Button android:id="@+id/play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Play / Jeda" />
+        <Button android:id="@+id/forward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+10 dtk" />
+    </LinearLayout>
+</LinearLayout>
